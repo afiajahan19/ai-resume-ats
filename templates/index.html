@@ -1,1017 +1,481 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>EVALUATE PRO — Hire with clarity</title>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EVALUATE PRO | AI Resume Screening</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 
 <body>
 
 <header class="topbar">
-  <a class="brand" href="#home">
-    <span class="brand-mark">E</span>
-    EVALUATE<span class="blue">PRO</span>
-  </a>
+    <a href="/" class="brand">
+        <span class="brand-icon">E</span>
+        <span>EVALUATE<span class="brand-light">PRO</span></span>
+    </a>
 
-  <button class="menu-toggle" id="menuToggle"
-          aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links">
+        <a href="#product">Product</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#history">History</a>
+        <a href="#faqs">FAQs</a>
+        <a href="#contact">Contact</a>
+    </nav>
 
-  <nav id="topNav">
-    <a href="#product">Product</a>
-    <a href="#workflow">How it works</a>
-    <a href="#dashboard">Dashboard</a>
-    <a href="#history">History</a>
-    <a href="#faq">FAQs</a>
-    <a href="#contact">Contact</a>
-  </nav>
-
-  <div class="top-actions">
-    <button type="button" class="login-btn">
-        Login
-    </button>
-  </div>
+    <div class="top-actions">
+        <button type="button" class="login-btn">Login</button>
+    </div>
 </header>
 
 <main>
 
-<!-- HERO SECTION -->
-<section class="hero" id="home">
+    <!-- HERO -->
+    <section class="hero" id="product">
+        <div class="hero-content">
+            <span class="eyebrow">SMARTER RECRUITMENT STARTS HERE</span>
 
-  <a class="announcement" href="#product">
-    <b>NEW</b> A clearer way to review resumes <span>→</span>
-  </a>
+            <h1>
+                Find the right talent.<br>
+                <span>Faster and smarter.</span>
+            </h1>
 
-  <h1>
-    Hire with clarity.<br>
-    Find the <em>right talent.</em>
-  </h1>
+            <p>
+                Evaluate resumes against job descriptions with an
+                intelligent screening system. Discover matching skills,
+                missing skills and ATS compatibility.
+            </p>
 
-  <p class="hero-copy">
-    A focused resume screening workspace for teams that want to compare
-    candidate skills with job requirements and make more informed hiring decisions.
-  </p>
-
-  <div class="hero-actions">
-    <a class="btn dark" href="#screening-form">Screen a resume</a>
-    <a class="btn light" href="#workflow">See how it works</a>
-  </div>
-
-  <small class="hero-note">
-    One resume at a time today. A smarter recruitment workflow, built step by step.
-  </small>
-
-  <div class="hero-preview">
-    <div class="browser">
-
-      <div class="browser-bar">
-        <span>● ● ●</span>
-        <span>app.evaluatepro.com / screening</span>
-        <b>AJ</b>
-      </div>
-
-      <div class="mock-app">
-
-        <aside>
-          <strong>▣ EVALUATE PRO</strong>
-          <span class="active">▦ &nbsp; Overview</span>
-          <span>＋ &nbsp; New screening</span>
-          <span>◎ &nbsp; Candidates</span>
-          <span>◷ &nbsp; History</span>
-          <small>Recruitment workspace</small>
-        </aside>
-
-        <div class="mock-main">
-
-          <small>WORKSPACE / OVERVIEW</small>
-          <h3>Candidate screening</h3>
-
-          <div class="mock-stats">
-
-            <div>
-              <small>ATS MATCH SCORE</small>
-              <b>86%</b>
-              <i>Illustrative preview</i>
+            <div class="hero-actions">
+                <a href="#screening-form" class="primary-btn">
+                    Screen a resume
+                </a>
+                <a href="#how-it-works" class="secondary-btn">
+                    Learn more
+                </a>
             </div>
 
-            <div>
-              <small>MATCHED SKILLS</small>
-              <b>08</b>
-              <i>Example data</i>
+            <div class="hero-note">
+                <span>✓</span> Simple resume screening
+                <span>✓</span> Skill matching
+                <span>✓</span> Screening history
             </div>
-
-            <div>
-              <small>MISSING SKILLS</small>
-              <b>02</b>
-              <i>Example data</i>
-            </div>
-
-          </div>
-
-          <div class="mock-card">
-            <b>Resume match overview</b>
-
-            <div class="bar"><i></i></div>
-
-            <div class="chips">
-              <span>Python</span>
-              <span>SQL</span>
-              <span>Flask</span>
-              <span>REST API</span>
-              <span class="miss">AWS</span>
-              <span class="miss">Docker</span>
-            </div>
-
-            <small>Sample interface · Not live data</small>
-          </div>
-
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div class="caption">
-    DESIGNED TO MAKE RESUME REVIEW MORE CLEAR AND CONSISTENT
-  </div>
-
-</section>
-
-<!-- PRODUCT SECTION -->
-<section class="intro section" id="product">
-
-  <small class="kicker">THE PRODUCT</small>
-
-  <h2>
-    Less guesswork in resume review.<br>
-    <span>More clarity in every comparison.</span>
-  </h2>
-
-  <p>
-    EVALUATE PRO compares the content of a resume with a job description
-    and presents the results in a format that is easier to review.
-  </p>
-
-</section>
-
-<!-- HOW IT WORKS -->
-<section class="workflow" id="workflow">
-
-  <aside class="workflow-nav">
-    <small class="kicker">HOW IT WORKS</small>
-    <a href="#step1">01 &nbsp; Add the role</a>
-    <a href="#step2">02 &nbsp; Upload a resume</a>
-    <a href="#step3">03 &nbsp; Review insights</a>
-  </aside>
-
-  <div class="workflow-content">
-
-    <article class="story" id="step1">
-
-      <div>
-        <small class="kicker">01 / ROLE REQUIREMENTS</small>
-
-        <h3>
-          Start with the role.
-          <span>Make requirements clear.</span>
-        </h3>
-
-        <p>
-          Paste the job description with the skills, qualifications and
-          experience expected for the position. It becomes the reference
-          for the resume comparison.
-        </p>
-      </div>
-
-      <div class="visual">
-        <small>JOB DESCRIPTION</small>
-        <div class="fake-line wide"></div>
-        <div class="fake-line"></div>
-        <div class="fake-line short"></div>
-
-        <b>Required skills</b>
-
-        <div class="chips">
-          <span>Python</span>
-          <span>SQL</span>
-          <span>Communication</span>
-          <span>Problem solving</span>
-        </div>
-      </div>
-
-    </article>
-
-    <article class="story" id="step2">
-
-      <div>
-        <small class="kicker">02 / RESUME UPLOAD</small>
-
-        <h3>
-          Bring in a resume.
-          <span>Keep the process simple.</span>
-        </h3>
-
-        <p>
-          Upload one PDF, DOC or DOCX file. The current application
-          extracts resume text and compares identified skills with
-          the job description.
-        </p>
-      </div>
-
-      <div class="visual gradient">
-        <div class="upload-preview">
-          <b>↑</b>
-          <strong>Resume uploaded</strong>
-          <small>candidate_resume.pdf</small>
-          <i>Ready for evaluation</i>
-        </div>
-      </div>
-
-    </article>
-
-    <article class="story" id="step3">
-
-      <div>
-        <small class="kicker">03 / SCREENING INSIGHTS</small>
-
-        <h3>
-          Review the match.
-          <span>See what stands out.</span>
-        </h3>
-
-        <p>
-          View the ATS percentage, matched skills, missing skills
-          and suggestions returned by the current evaluation process.
-        </p>
-      </div>
-
-      <div class="visual result-preview">
-        <b>Evaluation summary</b>
-        <strong>86%</strong>
-        <small>Illustrative score</small>
-        <div class="fake-line wide"></div>
-
-        <div class="chips">
-          <span>Python</span>
-          <span>SQL</span>
-          <span class="miss">AWS</span>
-        </div>
-      </div>
-
-    </article>
-
-  </div>
-</section>
-
-<!-- PRODUCT DETAILS -->
-<section class="stats">
-
-  <div>
-    <b>01</b>
-    <span>Resume per submission<br>in current version</span>
-  </div>
-
-  <div>
-    <b>PDF</b>
-    <span>Supported resume<br>format</span>
-  </div>
-
-  <div>
-    <b>DOCX</b>
-    <span>Supported resume<br>format</span>
-  </div>
-
-  <div>
-    <b>%</b>
-    <span>ATS match score<br>presentation</span>
-  </div>
-
-</section>
-
-<!-- DASHBOARD -->
-
-<!-- LIVE DASHBOARD -->
-<section class="section dashboard" id="dashboard">
-
-  <div class="section-heading">
-    <div>
-      <small class="kicker">YOUR WORKSPACE</small>
-      <h2>Screening <span>overview.</span></h2>
-    </div>
-    <p>Your dashboard is connected to your saved PostgreSQL screening records.</p>
-  </div>
-
-  <div class="dash-frame">
-
-    <aside class="dash-side">
-      <b>▣ EVALUATE PRO</b>
-      <small>WORKSPACE</small>
-
-      <a class="selected" href="#dashboard">▦ &nbsp; Overview</a>
-      <a href="#screening-form">＋ &nbsp; New screening</a>
-      <a href="#candidate-results">◎ &nbsp; Latest results</a>
-      <a href="#history">◷ &nbsp; History</a>
-
-      <small class="side-note">
-        Your saved resume evaluations
-      </small>
-    </aside>
-
-    <div class="dash-main">
-
-      <small>LIVE DATABASE / OVERVIEW</small>
-      <h3>Your screening activity</h3>
-
-      <div class="dash-stats">
-
-        <div>
-          <small>Total screenings</small>
-          <b>{{ total_screenings }}</b>
-          <i>Saved analyses</i>
         </div>
 
-        <div>
-          <small>Strong matches</small>
-          <b>{{ strong_matches }}</b>
-          <i>ATS score of 70% or above</i>
-        </div>
-
-        <div>
-          <small>Average match</small>
-          <b>{{ average_score }}%</b>
-          <i>Across all saved analyses</i>
-        </div>
-
-      </div>
-
-      <div class="live-history-preview">
-        <div class="history-heading">
-          <div>
-            <h4>Recent screenings</h4>
-            <p>Your five latest saved evaluations</p>
-          </div>
-          <a href="#history">View all →</a>
-        </div>
-
-        {% if recent_analyses %}
-          {% for item in recent_analyses %}
-            <div class="recent-row">
-              <div class="recent-file">
-                <span class="file-icon">PDF</span>
-                <div>
-                  <strong>{{ item.resume_name }}</strong>
-                  <small>
-                    {{ item.uploaded_at.strftime('%d %b %Y, %I:%M %p') if item.uploaded_at else 'Date unavailable' }}
-                  </small>
+        <div class="hero-visual">
+            <div class="visual-card">
+                <div class="visual-top">
+                    <span class="visual-dot"></span>
+                    <span>RESUME ANALYSIS</span>
+                    <span class="visual-status">Completed</span>
                 </div>
-              </div>
 
-              <strong class="recent-score">{{ item.ats_score }}%</strong>
+                <div class="visual-score">
+                    <div>
+                        <small>ATS MATCH SCORE</small>
+                        <h2>85<span>%</span></h2>
+                        <p>Strong compatibility</p>
+                    </div>
+                    <div class="score-circle">85%</div>
+                </div>
+
+                <div class="visual-line"></div>
+
+                <div class="visual-skill">
+                    <span>Python</span>
+                    <span class="skill-check">Matched ✓</span>
+                </div>
+                <div class="visual-skill">
+                    <span>SQL</span>
+                    <span class="skill-check">Matched ✓</span>
+                </div>
+                <div class="visual-skill">
+                    <span>Communication</span>
+                    <span class="skill-missing">Missing</span>
+                </div>
             </div>
-          {% endfor %}
-        {% else %}
-          <div class="empty-state">
-            <b>＋</b>
-            <strong>No screenings yet</strong>
-            <p>Your completed resume analyses will appear here.</p>
-            <a href="#screening-form">Start your first screening ↓</a>
-          </div>
-        {% endif %}
-      </div>
-
-    </div>
-  </div>
-</section>
+        </div>
+    </section>
 
 
-  <div class="section-heading">
-
-    <div>
-      <small class="kicker">YOUR WORKSPACE</small>
-
-      <h2>
-        A focused space for<br>
-        <span>resume evaluation.</span>
-      </h2>
-    </div>
-
-    <p>
-      The live screening form connects to your existing Flask application.
-      Dashboard statistics and management tools are illustrative until
-      the next backend phase.
-    </p>
-
-  </div>
-
-  <div class="dash-frame">
-
-    <aside class="dash-side">
-
-      <b>▣ EVALUATE PRO</b>
-      <small>WORKSPACE</small>
-
-      <a class="selected" href="#dashboard">▦ &nbsp; Overview</a>
-      <a href="#screening-form">＋ &nbsp; New screening</a>
-      <a href="#candidate-results">◎ &nbsp; Candidate results</a>
-      <a href="#history">◷ &nbsp; History</a>
-
-      <small class="side-note">
-        Bulk screening and team accounts are planned for a future release.
-      </small>
-
-    </aside>
-
-    <div class="dash-main">
-
-      <small>MONDAY / SCREENING WORKSPACE</small>
-
-      <h3>Good work starts with good information.</h3>
-
-      <div class="dash-stats">
-
-        <div>
-          <small>Total screenings</small>
-          <b>—</b>
-          <i>History backend planned</i>
+    <!-- HOW IT WORKS -->
+    <section class="section" id="how-it-works">
+        <div class="section-heading">
+            <span class="eyebrow">SIMPLE WORKFLOW</span>
+            <h2>How it works</h2>
+            <p>Three simple steps to evaluate a resume.</p>
         </div>
 
-        <div>
-          <small>Shortlisted</small>
-          <b>—</b>
-          <i>Planned feature</i>
+        <div class="steps-grid">
+            <article class="step-card">
+                <span class="step-number">01</span>
+                <h3>Upload Resume</h3>
+                <p>Upload one resume in PDF or DOCX format.</p>
+            </article>
+
+            <article class="step-card">
+                <span class="step-number">02</span>
+                <h3>Add Job Description</h3>
+                <p>Paste the job description to identify the required skills.</p>
+            </article>
+
+            <article class="step-card">
+                <span class="step-number">03</span>
+                <h3>View Results</h3>
+                <p>Review the ATS score, matched skills and missing skills.</p>
+            </article>
+        </div>
+    </section>
+
+
+    <!-- SCREENING FORM -->
+    <section class="section screening-section" id="screening-form">
+        <div class="section-heading">
+            <span class="eyebrow">RESUME EVALUATION</span>
+            <h2>Start screening</h2>
+            <p>Upload your resume and provide the job description.</p>
         </div>
 
-        <div>
-          <small>Average match</small>
-          <b>—</b>
-          <i>Data aggregation planned</i>
+        <div class="screening-card">
+
+            {% if error_message %}
+                <div class="alert error-alert">
+                    {{ error_message }}
+                </div>
+            {% endif %}
+
+            <form method="POST"
+                  action="{{ url_for('index') }}"
+                  enctype="multipart/form-data"
+                  id="screeningForm">
+
+                <div class="form-group">
+                    <label>Upload resume <span class="required">*</span></label>
+
+                    <label class="drop-zone" id="dropZone" for="resume">
+                        <span class="upload-icon">↑</span>
+
+                        <strong id="fileName">
+                            Drop your resume here or browse
+                        </strong>
+
+                        <span id="fileHint">
+                            PDF or DOCX · Maximum size 10 MB
+                        </span>
+
+                        <input
+                            type="file"
+                            id="resume"
+                            name="resume"
+                            accept=".pdf,.docx"
+                            required
+                        >
+                    </label>
+                </div>
+
+                <div class="form-group">
+                    <div class="label-row">
+                        <label for="job_description">
+                            Job description <span class="required">*</span>
+                        </label>
+                        <span id="charCount">0 characters</span>
+                    </div>
+
+                    <textarea
+                        id="job_description"
+                        name="job_description"
+                        placeholder="Paste the job description here. Include responsibilities, required skills and qualifications..."
+                        required
+                    ></textarea>
+
+                    <p class="form-tip">
+                        Tip: Include the required skills and qualifications
+                        for a more useful comparison.
+                    </p>
+                </div>
+
+                <button type="submit" class="submit-btn" id="analyzeBtn">
+                    Analyze resume
+                </button>
+
+                <p class="privacy-note">
+                    Your uploaded file is processed for analysis.
+                </p>
+            </form>
+        </div>
+    </section>
+
+
+    <!-- ATS RESULT -->
+    {% if result %}
+    <section class="section results-section" id="results">
+        <div class="section-heading">
+            <span class="eyebrow">ANALYSIS COMPLETE</span>
+            <h2>Your screening results</h2>
+            <p>Review the comparison between your resume and the job description.</p>
         </div>
 
-      </div>
+        <div class="result-card">
 
-      <div class="empty-state">
-        <b>＋</b>
-        <strong>Your next screening starts here.</strong>
-        <p>Use the form below to evaluate one resume against a job description.</p>
-        <a href="#screening-form">Go to screening form ↓</a>
-      </div>
+            <div class="result-score">
+                <span class="result-label">ATS MATCH SCORE</span>
 
-    </div>
-  </div>
-</section>
+                <div class="score-number">
+                    {{ result.score }}<span>%</span>
+                </div>
 
+                <div class="progress-track">
+                    <div class="progress-fill"
+                         data-score="{{ result.score }}"></div>
+                </div>
+            </div>
 
-<!-- SCREENING HISTORY -->
-<section class="section history-section" id="history">
+            <div class="result-columns">
+                <div class="skill-panel matched-panel">
+                    <h3>Matched Skills</h3>
+                    {% if result.matched %}
+                        {% for skill in result.matched %}
+                            <div class="skill-item">
+                                <span>{{ skill }}</span>
+                                <span>✓</span>
+                            </div>
+                        {% endfor %}
+                    {% else %}
+                        <p>No matched skills found.</p>
+                    {% endif %}
+                </div>
 
-  <div class="section-heading">
-    <div>
-      <small class="kicker">YOUR RECORDS</small>
-      <h2>Screening <span>history.</span></h2>
-    </div>
-    <p>Review the resumes you have previously analyzed and their saved ATS scores.</p>
-  </div>
+                <div class="skill-panel missing-panel">
+                    <h3>Missing Skills</h3>
+                    {% if result.missing %}
+                        {% for skill in result.missing %}
+                            <div class="skill-item">
+                                <span>{{ skill }}</span>
+                                <span>−</span>
+                            </div>
+                        {% endfor %}
+                    {% else %}
+                        <p>No missing skills found.</p>
+                    {% endif %}
+                </div>
+            </div>
 
-  <div class="history-card">
+            {% if result.suggestions %}
+            <div class="suggestions">
+                <h3>Suggestions for improvement</h3>
+                {% for suggestion in result.suggestions %}
+                    <p>• {{ suggestion }}</p>
+                {% endfor %}
+            </div>
+            {% endif %}
 
-    <div class="history-toolbar">
-      <div>
-        <h3>All screenings</h3>
-        <p>{{ history_records|length }} saved evaluation(s)</p>
-      </div>
-
-      <input
-        type="search"
-        id="historySearch"
-        placeholder="Search resume filename..."
-        aria-label="Search screening history"
-      >
-    </div>
-
-    {% if history_records %}
-      <div class="history-table-wrap">
-        <table class="history-table" id="historyTable">
-          <thead>
-            <tr>
-              <th>Resume</th>
-              <th>ATS score</th>
-              <th>Matched skills</th>
-              <th>Missing skills</th>
-              <th>Date analyzed</th>
-            </tr>
-          </thead>
-
-          <tbody>
-            {% for item in history_records %}
-              <tr>
-                <td class="history-filename">
-                  {{ item.resume_name }}
-                </td>
-
-                <td>
-                  <span class="score-pill
-                    {% if item.ats_score >= 70 %}score-high
-                    {% elif item.ats_score >= 40 %}score-medium
-                    {% else %}score-low{% endif %}">
-                    {{ item.ats_score }}%
-                  </span>
-                </td>
-
-                <td title="{{ item.matched_skills or '' }}">
-                  {{ item.matched_skills|default('—', true)|truncate(65) }}
-                </td>
-
-                <td title="{{ item.missing_skills or '' }}">
-                  {{ item.missing_skills|default('—', true)|truncate(65) }}
-                </td>
-
-                <td>
-                  {{ item.uploaded_at.strftime('%d %b %Y, %I:%M %p') if item.uploaded_at else '—' }}
-                </td>
-              </tr>
-            {% endfor %}
-          </tbody>
-        </table>
-      </div>
-
-      <p class="history-no-results" id="noHistoryResults" hidden>
-        No matching resume found.
-      </p>
-
-    {% else %}
-      <div class="history-empty">
-        <span>◷</span>
-        <h3>Your history is empty</h3>
-        <p>Once you analyze a resume, its score and details will be saved here.</p>
-        <a class="btn dark" href="#screening-form">Analyze a resume →</a>
-      </div>
+            <p class="result-disclaimer">
+                This score represents keyword and skill matching.
+                It is not a hiring decision or a guarantee of selection.
+            </p>
+        </div>
+    </section>
     {% endif %}
 
-  </div>
-</section>
 
-
-<!-- SCREENING FORM -->
-<section class="screening section" id="screening-form">
-
-  <div class="screening-intro">
-
-    <small class="kicker">START AN EVALUATION</small>
-
-    <h2>
-      One resume.<br>
-      <span>A clearer picture.</span>
-    </h2>
-
-    <p>
-      Upload a resume and paste the relevant job description.
-      Your existing screening backend will process the submission.
-    </p>
-
-    <div class="notice">
-      ⓘ &nbsp; Current version accepts one resume per submission and
-      uses keyword/skill matching. Bulk recruitment and semantic AI
-      analysis are not yet implemented.
-    </div>
-
-  </div>
-
-  <div class="form-card">
-    
-{% if error_message %}
-  <div class="form-error">{{ error_message }}</div>
-{% endif %}
-
-
-    <div class="form-heading">
-
-      <div>
-        <small class="kicker">NEW SCREENING</small>
-        <h3>Candidate evaluation</h3>
-        <p>Complete both fields to run an analysis.</p>
-      </div>
-
-      <small>01 / 01</small>
-
-    </div>
-
-    <form method="POST" enctype="multipart/form-data" id="screeningForm">
-
-      <label>
-        Upload resume
-        <small>Required</small>
-      </label>
-
-      <label class="drop-zone" id="dropZone" for="resume">
-
-        <b class="upload-icon">↑</b>
-
-        <strong id="fileName">
-          Drop your resume here or browse
-        </strong>
-
-        <span id="fileHint">
-          PDF, DOC or DOCX · One file per submission
-        </span>
-
-        <input
-          type="file"
-          id="resume"
-          name="resume"
-          accept=".pdf,.doc,.docx"
-          required
-        >
-
-      </label>
-
-      <div class="label-row">
-        <label for="job_description">
-          Job description
-          <small>Required</small>
-        </label>
-
-        <span id="charCount">0 characters</span>
-      </div>
-
-      <textarea
-        id="job_description"
-        name="job_description"
-        rows="7"
-        placeholder="Paste the job description here. Include responsibilities, required skills, qualifications and experience..."
-        required
-      ></textarea>
-
-      <small class="helper">
-        Tip: Include specific skills and role requirements for a more useful comparison.
-      </small>
-
-      <div class="form-bottom">
-
-        <span>◇ &nbsp; Your submission is processed by this application.</span>
-
-        <button class="btn dark" id="submitButton" type="submit">
-          Analyze resume 
-        </button>
-
-      </div>
-
-    </form>
-  </div>
-</section>
-
-<!-- FLASK RESULTS -->
-{% if result %}
-
-<section class="section results" id="candidate-results">
-
-  <div class="section-heading">
-
-    <div>
-      <small class="kicker">SCREENING COMPLETE</small>
-      <h2>Your evaluation <span>results.</span></h2>
-    </div>
-
-    <small class="ready">● RESULTS READY</small>
-
-  </div>
-
-  <div class="result-stats">
-
-    <div class="score-card">
-      <small>ATS MATCH SCORE</small>
-
-      <b>{{ result.score }}<span>%</span></b>
-
-      <div class="result-bar">
-        <i class="progress-fill" data-score="{{ result.score }}"></i>
-      </div>
-
-      <p>
-        Keyword and skill match based on the submitted job description.
-      </p>
-    </div>
-
-    <div>
-      <small>MATCHED SKILLS</small>
-      <b>{{ result.matched|length }}</b>
-      <span>Identified in resume</span>
-    </div>
-
-    <div>
-      <small>MISSING SKILLS</small>
-      <b>{{ result.missing|length }}</b>
-      <span>Not identified in resume</span>
-    </div>
-
-  </div>
-
-  <div class="skill-results">
-
-    <article>
-      <h4>● Matched skills</h4>
-
-      <div class="chips">
-        {% for skill in result.matched %}
-          <span>{{ skill }}</span>
-        {% else %}
-          <small>No matched skills were identified.</small>
-        {% endfor %}
-      </div>
-    </article>
-
-    <article>
-      <h4 class="red">● Missing skills</h4>
-
-      <div class="chips">
-        {% for skill in result.missing %}
-          <span class="miss">{{ skill }}</span>
-        {% else %}
-          <small>No missing skills were identified.</small>
-        {% endfor %}
-      </div>
-    </article>
-
-  </div>
-
-  <article class="suggestions">
-
-    <h4>✦ Suggestions</h4>
-
-    <ul>
-      {% for s in result.suggestions %}
-        <li>{{ s }}</li>
-      {% else %}
-        <li>No additional suggestions were returned.</li>
-      {% endfor %}
-    </ul>
-
-  </article>
-
-</section>
-
-{% endif %}
-
-<!-- FAQ -->
-<section class="faq section" id="faq">
-
-  <div>
-
-    <small class="kicker">GOOD TO KNOW</small>
-
-    <h2>
-      Answers before<br>
-      <span>you get started.</span>
-    </h2>
-
-    <p>A few details about the current version of EVALUATE PRO.</p>
-
-    <a href="mailto:k.afiajahan@gmail.com">
-      Still have a question? Contact us ↗
-    </a>
-
-  </div>
-
-  <div class="faq-list">
-
-    <details>
-      <summary>
-        Can I upload multiple resumes at once?
-        <b>＋</b>
-      </summary>
-      <p>
-        Not yet. The current Flask application accepts one resume per submission.
-        Bulk resume screening is planned for a future backend update.
-      </p>
-    </details>
-
-    <details>
-      <summary>
-        Which resume formats are supported?
-        <b>＋</b>
-      </summary>
-      <p>
-        The form accepts PDF, DOC and DOCX files.
-        Actual extraction depends on the existing backend implementation.
-      </p>
-    </details>
-
-    <details>
-      <summary>
-        How is the ATS score calculated?
-        <b>＋</b>
-      </summary>
-      <p>
-        The current implementation uses keyword and skill matching between
-        extracted resume text and the job description. It is not a semantic
-        AI assessment or a guarantee of candidate suitability.
-      </p>
-    </details>
-
-    <details>
-      <summary>
-        Can I revisit past evaluations?
-        <b>＋</b>
-      </summary>
-      <p>
-        A persistent screening history is planned. The current interface
-        does not yet provide a connected history dashboard.
-      </p>
-    </details>
-
-    <details>
-      <summary>
-        Does it support organisation accounts?
-        <b>＋</b>
-      </summary>
-      <p>
-        Authentication, organisation accounts, job openings and team access
-        are planned for a future backend phase.
-      </p>
-    </details>
-
-  </div>
-</section>
-
-<!-- ROADMAP -->
-<section class="roadmap section">
-
-  <div class="section-heading">
-
-    <div>
-      <small class="kicker">WHAT'S NEXT</small>
-
-      <h2>
-        Built in stages.<br>
-        <span>Designed to grow.</span>
-      </h2>
-    </div>
-
-    <p>
-      The roadmap focuses on evolving the current evaluator into
-      a practical recruitment workspace.
-    </p>
-
-  </div>
-
-  <div class="roadmap-list">
-
-    <div>
-      <b class="current">CURRENT</b>
-      <strong>Single-resume evaluation</strong>
-      <span>Available</span>
-      <p>Upload one resume, compare skills and review suggestions.</p>
-    </div>
-
-    <div>
-      <b>PLANNED</b>
-      <strong>Bulk candidate screening</strong>
-      <span>Future phase</span>
-      <p>Upload multiple resumes and compare candidates for a role.</p>
-    </div>
-
-    <div>
-      <b>PLANNED</b>
-      <strong>Recruitment workspace</strong>
-      <span>Future phase</span>
-      <p>Job openings, candidate history, shortlist status and reports.</p>
-    </div>
-
-  </div>
-</section>
-
-<!-- CALL TO ACTION -->
-<section class="cta">
-
-  <small class="kicker">MAKE THE NEXT REVIEW CLEARER</small>
-
-  <h2>
-    Good hiring starts<br>
-    with <span>better insight.</span>
-  </h2>
-
-  <p>
-    Try the current resume evaluation workflow and see the match details for yourself.
-  </p>
-
-  <a class="btn dark" href="#screening-form">Start screening →</a>
-
-</section>
-
-<!-- CONTACT -->
-<section class="contact section" id="contact">
-
-  <div>
-
-    <small class="kicker">GET IN TOUCH</small>
-
-    <h2>
-      Let's make hiring<br>
-      <span>more thoughtful.</span>
-    </h2>
-
-    <p>Questions, feedback or ideas for the next version? Reach out.</p>
-
-  </div>
-
-  <div class="contact-links">
-
-    <a href="mailto:k.afiajahan@gmail.com">
-      <small>EMAIL</small>
-      <b>k.afiajahan@gmail.com</b>
-      <i>↗</i>
-    </a>
-
-    <a href="https://www.linkedin.com/in/afiajahan-k/"
-       target="_blank" rel="noopener noreferrer">
-      <small>LINKEDIN</small>
-      <b>Connect professionally</b>
-      <i>↗</i>
-    </a>
-
-    <a href="https://github.com/afiajahan19"
-       target="_blank" rel="noopener noreferrer">
-      <small>GITHUB</small>
-      <b>Explore the project</b>
-      <i>↗</i>
-    </a>
-
-  </div>
-</section>
-
-<!-- SIGN IN -->
-<section class="signin section" id="signin">
-
-  <small class="kicker">ACCOUNT ACCESS</small>
-
-  <h2>Team sign-in is <span>on the roadmap.</span></h2>
-
-  <p>
-    Authentication and organisation accounts are not connected
-    to the current backend.
-  </p>
-
-  <a href="mailto:k.afiajahan@gmail.com?subject=EVALUATE%20PRO%20Account%20Access">
-    Ask about access ↗
-  </a>
-
-</section>
+    <!-- DASHBOARD -->
+    <section class="section dashboard-section" id="dashboard">
+        <div class="section-heading">
+            <span class="eyebrow">YOUR WORKSPACE</span>
+            <h2>Screening dashboard</h2>
+            <p>Overview of your saved resume screening records.</p>
+        </div>
+
+        <div class="stats-grid">
+            <article class="stat-card">
+                <span>Total Screenings</span>
+                <h3>{{ total_screenings }}</h3>
+                <p>All saved analyses</p>
+            </article>
+
+            <article class="stat-card">
+                <span>Strong Matches</span>
+                <h3>{{ strong_matches }}</h3>
+                <p>Scores of 70% or above</p>
+            </article>
+
+            <article class="stat-card">
+                <span>Average ATS Score</span>
+                <h3>{{ average_score }}%</h3>
+                <p>Across saved analyses</p>
+            </article>
+        </div>
+
+        <div class="dashboard-table-card">
+            <h3>Recent screenings</h3>
+
+            {% if recent_analyses %}
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Resume</th>
+                            <th>ATS Score</th>
+                            <th>Date</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        {% for item in recent_analyses %}
+                        <tr>
+                            <td>{{ item.resume_name }}</td>
+                            <td>
+                                <span class="score-pill">
+                                    {{ item.ats_score }}%
+                                </span>
+                            </td>
+                            <td>
+                                {{ item.uploaded_at.strftime('%d %b %Y') if item.uploaded_at else '—' }}
+                            </td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+            {% else %}
+                <p class="empty-state">No screening records yet.</p>
+            {% endif %}
+        </div>
+    </section>
+
+
+    <!-- HISTORY -->
+    <section class="section" id="history">
+        <div class="section-heading">
+            <span class="eyebrow">SAVED RECORDS</span>
+            <h2>Screening history</h2>
+            <p>View your previously completed resume analyses.</p>
+        </div>
+
+        <div class="dashboard-table-card">
+            <div class="history-header">
+                <h3>All screenings</h3>
+
+                <input
+                    type="search"
+                    id="historySearch"
+                    placeholder="Search resumes..."
+                    aria-label="Search screening history"
+                >
+            </div>
+
+            {% if history_records %}
+            <div class="table-wrap">
+                <table id="historyTable">
+                    <thead>
+                        <tr>
+                            <th>Resume Name</th>
+                            <th>ATS Score</th>
+                            <th>Matched Skills</th>
+                            <th>Missing Skills</th>
+                            <th>Uploaded At</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        {% for item in history_records %}
+                        <tr>
+                            <td>{{ item.resume_name }}</td>
+                            <td>
+                                <span class="score-pill">
+                                    {{ item.ats_score }}%
+                                </span>
+                            </td>
+                            <td>{{ item.matched_skills or '—' }}</td>
+                            <td>{{ item.missing_skills or '—' }}</td>
+                            <td>
+                                {{ item.uploaded_at.strftime('%d %b %Y, %I:%M %p') if item.uploaded_at else '—' }}
+                            </td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+            {% else %}
+                <p class="empty-state">Your screening history will appear here.</p>
+            {% endif %}
+        </div>
+    </section>
+
+
+    <!-- FAQ -->
+    <section class="section faq-section" id="faqs">
+        <div class="section-heading">
+            <span class="eyebrow">HELP CENTER</span>
+            <h2>Frequently asked questions</h2>
+        </div>
+
+        <div class="faq-list">
+            <details>
+                <summary>What is EVALUATE PRO?</summary>
+                <p>
+                    EVALUATE PRO is a resume screening system that compares
+                    resume skills with a job description and calculates
+                    a matching score.
+                </p>
+            </details>
+
+            <details>
+                <summary>Which resume formats are supported?</summary>
+                <p>PDF and DOCX formats are supported.</p>
+            </details>
+
+            <details>
+                <summary>How is the ATS score calculated?</summary>
+                <p>
+                    The system identifies relevant skills and keywords
+                    and compares them with the job description.
+                </p>
+            </details>
+
+            <details>
+                <summary>Can I view previous screening results?</summary>
+                <p>
+                    Yes. Saved screening records are displayed in the
+                    dashboard and screening history.
+                </p>
+            </details>
+
+            <details>
+                <summary>Does the score guarantee selection?</summary>
+                <p>
+                    No. The score indicates keyword and skill matching.
+                    It does not guarantee an interview or job offer.
+                </p>
+            </details>
+        </div>
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="section contact-section" id="contact">
+        <span class="eyebrow">GET IN TOUCH</span>
+        <h2>Have questions?</h2>
+        <p>Contact the EVALUATE PRO project team for assistance.</p>
+        <a href="mailto:afiajahan19@gmail.com" class="primary-btn">
+            Contact us →
+        </a>
+    </section>
 
 </main>
 
-<!-- FOOTER -->
-<footer>
 
-  <a class="brand" href="#home">
-    <span class="brand-mark">E</span>
-    EVALUATE<span class="blue">PRO</span>
-  </a>
+<footer class="footer">
+    <a href="/" class="brand footer-brand">
+        <span class="brand-icon">E</span>
+        <span>EVALUATE<span class="brand-light">PRO</span></span>
+    </a>
 
-  <p>Resume insights for more informed hiring.</p>
-
-  <div>
-    <a href="#product">Product</a>
-    <a href="#faq">FAQs</a>
-    <a href="#contact">Contact</a>
-  </div>
-
-  <small>
-    © <span id="year"></span> EVALUATE PRO. All rights reserved.
-  </small>
-
+    <p>© 2026 EVALUATE PRO. All rights reserved.</p>
+    <a href="#product">Back to top ↑</a>
 </footer>
-
-<script>
-document.addEventListener("DOMContentLoaded", function () {
-    const searchInput = document.getElementById("historySearch");
-    const historyTable = document.getElementById("historyTable");
-    const noResults = document.getElementById("noHistoryResults");
-
-    if (!searchInput || !historyTable) return;
-
-    searchInput.addEventListener("input", function () {
-        const searchValue = this.value.toLowerCase().trim();
-        const rows = historyTable.querySelectorAll("tbody tr");
-        let visibleCount = 0;
-
-        rows.forEach(function (row) {
-            const filename = row.cells[0].textContent.toLowerCase();
-            const matches = filename.includes(searchValue);
-
-            row.style.display = matches ? "" : "none";
-
-            if (matches) visibleCount++;
-        });
-
-        noResults.hidden = visibleCount !== 0;
-    });
-});
-</script>
 
 <script src="{{ url_for('static', filename='script.js') }}"></script>
 
