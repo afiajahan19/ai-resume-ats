@@ -34,8 +34,9 @@
   </nav>
 
   <div class="top-actions">
-    <a href="#signin">Sign in</a>
-    <a class="btn dark small" href="#screening-form">Start screening ↗</a>
+  <a href="{{ url_for('login') }}" class="login-btn">
+    Login
+  </a>
   </div>
 </header>
 
@@ -655,7 +656,7 @@
         <span>◇ &nbsp; Your submission is processed by this application.</span>
 
         <button class="btn dark" id="submitButton" type="submit">
-          Analyze resume →
+          Analyze resume
         </button>
 
       </div>
