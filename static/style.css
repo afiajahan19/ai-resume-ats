@@ -2120,3 +2120,19 @@ footer > div a {
         max-width: 190px;
     }
 }
+.login-btn {
+    background: #17181e;
+    color: #ffffff;
+    border: none;
+    border-radius: 16px;
+    padding: 18px 36px;
+    font-size: 20px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.login-btn:hover {
+    background: #292a32;
+    transform: translateY(-2px);
+}
