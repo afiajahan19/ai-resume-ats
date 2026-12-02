@@ -13,7 +13,7 @@
 <header class="topbar">
     <a href="/" class="brand">
         <span class="brand-icon">E</span>
-        <span>EVALUATE<span class="brand-light">PRO</span></span>
+        <span>EVALUATE <span class="brand-light">PRO</span></span>
     </a>
 
     <nav class="nav-links">
@@ -26,7 +26,8 @@
     </nav>
 
     <div class="top-actions">
-        <button type="button" class="login-btn">Login</button>
+        <a href="#screening-form" class="signin-link">Sign in</a>
+        <a href="#screening-form" class="create-btn">Create account</a>
     </div>
 </header>
 
@@ -35,98 +36,130 @@
     <!-- HERO -->
     <section class="hero" id="product">
         <div class="hero-content">
-            <span class="eyebrow">SMARTER RECRUITMENT STARTS HERE</span>
+            <span class="eyebrow">THE PRODUCT</span>
 
             <h1>
-                Find the right talent.<br>
-                <span>Faster and smarter.</span>
+                Less guesswork in resume review.<br>
+                <span>More clarity in every comparison.</span>
             </h1>
 
             <p>
-                Evaluate resumes against job descriptions with an
-                intelligent screening system. Discover matching skills,
-                missing skills and ATS compatibility.
+                EVALUATE PRO compares the content of a resume with a job
+                description and presents the results in a format that is
+                easier to review.
             </p>
-
-            <div class="hero-actions">
-                <a href="#screening-form" class="primary-btn">
-                    Screen a resume
-                </a>
-                <a href="#how-it-works" class="secondary-btn">
-                    Learn more
-                </a>
-            </div>
-
-            <div class="hero-note">
-                <span>✓</span> Simple resume screening
-                <span>✓</span> Skill matching
-                <span>✓</span> Screening history
-            </div>
-        </div>
-
-        <div class="hero-visual">
-            <div class="visual-card">
-                <div class="visual-top">
-                    <span class="visual-dot"></span>
-                    <span>RESUME ANALYSIS</span>
-                    <span class="visual-status">Completed</span>
-                </div>
-
-                <div class="visual-score">
-                    <div>
-                        <small>ATS MATCH SCORE</small>
-                        <h2>85<span>%</span></h2>
-                        <p>Strong compatibility</p>
-                    </div>
-                    <div class="score-circle">85%</div>
-                </div>
-
-                <div class="visual-line"></div>
-
-                <div class="visual-skill">
-                    <span>Python</span>
-                    <span class="skill-check">Matched ✓</span>
-                </div>
-                <div class="visual-skill">
-                    <span>SQL</span>
-                    <span class="skill-check">Matched ✓</span>
-                </div>
-                <div class="visual-skill">
-                    <span>Communication</span>
-                    <span class="skill-missing">Missing</span>
-                </div>
-            </div>
         </div>
     </section>
 
 
     <!-- HOW IT WORKS -->
-    <section class="section" id="how-it-works">
-        <div class="section-heading">
-            <span class="eyebrow">SIMPLE WORKFLOW</span>
-            <h2>How it works</h2>
-            <p>Three simple steps to evaluate a resume.</p>
+    <section class="workflow-section" id="how-it-works">
+
+        <aside class="workflow-sidebar">
+            <span class="eyebrow">HOW IT WORKS</span>
+
+            <a href="#screening-form">
+                <span>01</span> Add the role
+            </a>
+
+            <a href="#screening-form">
+                <span>02</span> Upload a resume
+            </a>
+
+            <a href="#results">
+                <span>03</span> Review insights
+            </a>
+        </aside>
+
+        <div class="workflow-content">
+
+            <div class="workflow-description">
+                <span class="eyebrow">01 / ROLE REQUIREMENTS</span>
+
+                <h2>Start with the role. <span>Make requirements clear.</span></h2>
+
+                <p>
+                    Paste the job description with the skills, qualifications
+                    and experience expected for the position. It becomes
+                    the reference for the resume comparison.
+                </p>
+            </div>
+
+            <div class="workflow-preview">
+                <span class="preview-label">JOB DESCRIPTION</span>
+
+                <div class="skeleton-line"></div>
+                <div class="skeleton-line medium"></div>
+                <div class="skeleton-line short"></div>
+
+                <h4>Required skills</h4>
+
+                <div class="preview-tags">
+                    <span>Python</span>
+                    <span>SQL</span>
+                    <span>Communication</span>
+                    <span>Problem solving</span>
+                </div>
+            </div>
+
         </div>
 
-        <div class="steps-grid">
-            <article class="step-card">
-                <span class="step-number">01</span>
-                <h3>Upload Resume</h3>
-                <p>Upload one resume in PDF or DOCX format.</p>
-            </article>
+        <div class="workflow-second">
+            <div class="workflow-description">
+                <span class="eyebrow">02 / RESUME UPLOAD</span>
 
-            <article class="step-card">
-                <span class="step-number">02</span>
-                <h3>Add Job Description</h3>
-                <p>Paste the job description to identify the required skills.</p>
-            </article>
+                <h2>Upload a resume. <span>Keep the process simple.</span></h2>
 
-            <article class="step-card">
-                <span class="step-number">03</span>
-                <h3>View Results</h3>
-                <p>Review the ATS score, matched skills and missing skills.</p>
-            </article>
+                <p>
+                    Upload one resume in PDF or DOCX format.
+                    The system extracts its content for comparison
+                    with the job description.
+                </p>
+            </div>
+
+            <div class="workflow-preview upload-preview">
+                <div class="preview-file-icon">PDF</div>
+                <h4>Resume document</h4>
+                <p>Upload a resume to begin the evaluation.</p>
+                <span class="preview-file-note">PDF or DOCX · Maximum size 10 MB</span>
+            </div>
         </div>
+
+        <div class="workflow-second">
+            <div class="workflow-description">
+                <span class="eyebrow">03 / SCREENING INSIGHTS</span>
+
+                <h2>Review the results. <span>Understand the comparison.</span></h2>
+
+                <p>
+                    Review the ATS score, matched skills, missing skills
+                    and suggestions to understand how the resume compares
+                    with the role.
+                </p>
+            </div>
+
+            <div class="workflow-preview">
+                <span class="preview-label">RESUME MATCH OVERVIEW</span>
+
+                <div class="preview-score-row">
+                    <strong>85%</strong>
+                    <span>Illustrative preview</span>
+                </div>
+
+                <div class="preview-progress">
+                    <span></span>
+                </div>
+
+                <div class="preview-tags">
+                    <span>Python</span>
+                    <span>SQL</span>
+                    <span>Flask</span>
+                    <span class="missing-tag">AWS</span>
+                    <span class="missing-tag">Docker</span>
+                </div>
+            </div>
+        </div>
+
     </section>
 
 
@@ -460,7 +493,7 @@
         <h2>Have questions?</h2>
         <p>Contact the EVALUATE PRO project team for assistance.</p>
         <a href="mailto:afiajahan19@gmail.com" class="primary-btn">
-            Contact us →
+            Contact us
         </a>
     </section>
 
@@ -470,11 +503,11 @@
 <footer class="footer">
     <a href="/" class="brand footer-brand">
         <span class="brand-icon">E</span>
-        <span>EVALUATE<span class="brand-light">PRO</span></span>
+        <span>EVALUATE <span class="brand-light">PRO</span></span>
     </a>
 
     <p>© 2026 EVALUATE PRO. All rights reserved.</p>
-    <a href="#product">Back to top ↑</a>
+    <a href="#product">Back to top</a>
 </footer>
 
 <script src="{{ url_for('static', filename='script.js') }}"></script>
